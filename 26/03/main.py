@@ -35,15 +35,7 @@ class Solution:
         for y in range(len(grid)):
             for x in range(len(grid[y])):
                 for i in range(1, min(len(grid[y]) - x, len(grid) - y)):
-                    if (
-                        grid[y][x] == "#"
-                        and grid[y][x + i] == "#"
-                        and grid[y + i][x] == "#"
-                        and grid[y + i][x + i] == "#"
-                    ):
-                        res += 1
-
-                    for rot in range(1, i):
+                    for rot in range(i):
                         # upper left
                         if grid[y][x + rot] != "#":
                             continue
