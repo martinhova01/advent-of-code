@@ -29,9 +29,7 @@ class Solution:
 
     def part2(self):
         grid = self.data.splitlines()
-
         res = 0
-
         for y in range(len(grid)):
             for x in range(len(grid[y])):
                 for i in range(1, min(len(grid[y]) - x, len(grid) - y)):
